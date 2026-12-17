@@ -1,96 +1,54 @@
-# README Med-Q Optimization Dashboard 
+# Med-Q — Hospital Queue Dashboard
 
-## Introduction 
-**Med-Q Optimization Dashboard**
-is a real-time patient flow and queue management system designed to reduce medical wait times and inprove transparency for patients. This platform empowers medical offices administrators with predictive and analytics to anticipate patients surges and allocate resources efficienly helping patients feel more informed and reducing stress during their waiting experience.
+Med-Q is a capstone project that simulates a hospital queue management dashboard. It gives staff a real-time view of patient flow and estimated wait times, and gives patients a simple check-in/status experience.
 
----
+**Live demo:** https://medq-peach.vercel.app
 
-## Features 
+## Features
 
-### Core Features 
-- **Patient Check in Interface** - simple and intuitive system for patients to register their arrival. 
-- **Queue Visualization Panel** – Real-time view of all patients in queue.  
-- **Average Wait Time Display** – Displays estimated waiting time for each patient.  
-- **Predictive Wait Time Engine** – Uses machine learning to forecast future wait times.  
-- **Database Logging & REST API** – All data interactions are logged with accessible endpoints.
+- Patient check-in and queue visualization
+- Real-time queue updates via Socket.IO
+- JWT-based authentication for staff/patient flows
+- Estimated wait-time display backed by a Python regression model (retrained after visits)
+- REST API endpoints for queue and prediction data
+- Historical/analytics views for queue activity
 
-### Growth Features 
-- Overload Alerts
-- Historical Data 
-- Role-Based Login
-- Heatmap of Wait Times by Hour/Day  
-- Custom Data Export (CSV)
-- Public Patient ETA Display
+## Tech Stack
 
-### Enhancement Features 
-- Predictive Staffing Recommendations  
-- Integration API for hospital systems  
-- AI-Powered Severity Classification  
-- IoT Integration for Check-In Kiosks 
-- Staff Utilization Dashboard
----
+- **Frontend:** React, Chart.js / D3
+- **Backend:** Python, Flask, Flask-SocketIO
+- **Data/ML:** scikit-learn (wait-time prediction), PostgreSQL
+- **Testing:** PyTest
 
-## Techonlogies
+## Local Setup
 
-**Backend:**  
-- Python (Flask) – Core backend framework  
-- scikit-learn – Predictive modeling for patient flow  
-- PyTest – Automated testing for backend logic  
+> Exact commands may vary by environment; see `package.json` and backend requirements in the repo.
 
-**Frontend:**  
-- React.js – Interactive dashboard and interfaces  
-- D3.js & Chart.js – Dynamic data visualizations  
-- Socket.io – Real-time updates and synchronization  
+```bash
+git clone https://github.com/neutral207/medq.git
+cd medq
+pip install -r requirements.txt
+npm install
+```
 
-**Database & Infrastructure:**  
-- PostgreSQL – Relational database  
-- AWS – Cloud hosting and data storage  
-- Docker – Containerized development and deployment  
+Run backend and frontend in separate terminals:
 
----
+```bash
+python app.py
+npm start
+```
 
-## Installation 
+## Project Status
 
-### For End Users 
-1. Visit the hosted web application (URL TBD).
-2. Create or log in to your account (patient or staff).
-3. Begin checking in, viewing your estimated wait time, and tracking your progress in the queue.
+Capstone prototype (pre-alpha). Built as a team project; active development has paused.
 
-### For Local Use 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/neutral207/medq
-   cd medical-queue-dashboard
-   ```
-2. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   npm install
-   ```
-3. Run the backend server:
-   ```bash
-   python app.py
-   ```
-4. Run the React frontend:
-   ```bash
-   npm start
-   ```
-5. Visit ' ' to view the dashboard.
+## Team
+
+- Joel Simpson — Project Lead / Backend Developer
+- Gustavo Bastos — Full Stack Developer
+- Cheyenne McMahan — Machine Learning Engineer
+- Chad Gibson — Mentor / Instructor
 
 ## License
-This project is licensed under the **MIT License** – free for modification and distribution with attribution.
 
-## Contributors
-- **Chad Gibson** - Mentor/instructor
-- **Joel Simpson** – Project Lead, Backend Developer  
-- **Gustavo Bastos** - Full Stack Developer 
-- **Cheyenne McMahan** - - Machine Learning Engineer – Prediction model creation and maintenance  
-
- - QA Engineer – API and UI testing
-
-  ** Project Status 
-  **Status:** Pre-Alpha
-  The project's initial phase is almost complete, with initial testing beginning soon.
-
-  
+MIT (see repository history; license file to be added).
