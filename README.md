@@ -51,4 +51,4 @@ Capstone prototype (pre-alpha). Built as a team project; active development has 
 
 ## License
 
-MIT (see repository history; license file to be added).
+[MIT](LICENSE)
